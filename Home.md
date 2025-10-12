@@ -97,11 +97,12 @@ Hier findest du eine Übersicht der wichtigsten Themen und Unterseiten des PoolC
 - [Status-States](statusStates)
 
 ### 🧠 Erweiterte Systeme
-- [Pumpen-Live & Lernsystem (ab Version 0.3.0)](Pumpen-Live-&-Lernsystem-(ab-Version-0.3.0))
+
 - [Statistik- und Diagnose-Module (in Entwicklung)](Geplant-Statistik-und-Diagnose)
 
 ### 🕓 Versionen & Änderungen
-- [Changelog & Versionsübersicht](Changelog)
+- 📦 **[Changelog & Versionsübersicht](https://github.com/DasBo1975/ioBroker.poolcontrol/blob/main/CHANGELOG.md)**
+
 
 
 ## 💬 Mitwirken & Feedback
