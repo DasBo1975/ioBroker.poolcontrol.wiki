@@ -77,13 +77,13 @@ Beispiel für `status.overview_json`:
   "season_active": true
 }
 
-⚠️ Fehlerbehandlung
+  Fehlerbehandlung
 
  - Ungültige oder fehlende States werden übersprungen, Warnung im Log (warn).
  - Routine-Aktualisierungen erscheinen im debug-Level.
  - Fehlerhafte Berechnungen führen nicht zum Abbruch, sondern zur Protokollierung.
 
-📘 Besonderheiten
+  Besonderheiten
 
  - Arbeitet vollständig eventbasiert, ohne Schleifen oder Polling.
  - Sämtliche Berechnungen und Ausgaben erfolgen asynchron.
