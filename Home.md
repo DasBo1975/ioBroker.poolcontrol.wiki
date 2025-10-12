@@ -80,7 +80,7 @@ Hier findest du eine Übersicht der wichtigsten Themen und Unterseiten des PoolC
 - [temperatureHelper](temperatureHelper)
 - [runtimeHelper](runtimeHelper)
 - [pumpHelper – Basissteuerung](pumpHelper)
-- [Pumpen-Live & Lernsystem (ab Version 0.3.0)](Pumpen-Live-&-Lernsystem-(ab-Version-0.3.0))
+- [Pumpen-Live & Lernsystem (ab Version 0.3.0)](Pumpen%E2%80%90Live-&-Lernsystem-(ab-Version-0.3.0))
 - [solarHelper](solarHelper)
 - [frostHelper](frostHelper)
 - [controlHelper](controlHelper)
