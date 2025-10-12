@@ -110,6 +110,7 @@ Alles geschieht **ereignisgesteuert**, es gibt keine zyklischen Timer.
 
 ## 🧾 Beispielhafter Objektbaum
 
+<pre>
 temperature
 ├── collector
 │   ├── current = 41.7
@@ -125,6 +126,8 @@ temperature
     ├── collector_outside = 17.2
     ├── surface_ground = 4.1
     └── flow_return = 6.5
+</pre>
+
 
 ---
 
