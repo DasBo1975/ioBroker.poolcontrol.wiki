@@ -112,20 +112,19 @@ Alles geschieht **ereignisgesteuert**, es gibt keine zyklischen Timer.
 
 temperature
 ├── collector
-│ ├── current = 41.7
-│ ├── min_today = 38.1
-│ ├── max_today = 42.3
-│ └── delta_per_hour = +0.6
+│   ├── current = 41.7
+│   ├── min_today = 38.1
+│   ├── max_today = 42.3
+│   └── delta_per_hour = +0.6
 ├── surface
-│ ├── current = 26.4
-│ ├── min_today = 24.8
-│ ├── max_today = 27.2
-│ └── delta_per_hour = +0.3
+│   ├── current = 26.4
+│   ├── min_today = 24.8
+│   ├── max_today = 27.2
+│   └── delta_per_hour = +0.3
 └── delta
-├── collector_outside = 17.2
-├── surface_ground = 4.1
-└── flow_return = 6.5
-
+    ├── collector_outside = 17.2
+    ├── surface_ground = 4.1
+    └── flow_return = 6.5
 
 ---
 
