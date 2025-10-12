@@ -64,6 +64,46 @@ Die detaillierte Beschreibung des Adapters findest du in den folgenden Kapiteln:
 
 ---
 
+---
+
+## 📚 Inhaltsübersicht
+
+Hier findest du eine Übersicht der wichtigsten Themen und Unterseiten des PoolControl-Wikis.
+
+### ⚙️ Konfiguration
+- [Instanz-Konfiguration](Instanz-Konfiguration)
+- [Allgemeine Einstellungen](Allgemeine-Einstellungen)
+- [Pumpen-Einstellungen](Pumpen-Einstellungen)
+- [Temperatur- & Solarsteuerung](Temperatur-und-Solarsteuerung)
+
+### 🧩 Helper-Module
+- [temperatureHelper](temperatureHelper)
+- [runtimeHelper](runtimeHelper)
+- [pumpHelper – Basissteuerung](pumpHelper)
+- [Pumpen-Live & Lernsystem (ab Version 0.3.0)](Pumpen-Live-&-Lernsystem-(ab-Version-0.3.0))
+- [solarHelper](solarHelper)
+- [frostHelper](frostHelper)
+- [controlHelper](controlHelper)
+- [speechHelper & speechTextHelper](speechHelper)
+- [statusHelper](statusHelper)
+- [migrationHelper](migrationHelper)
+
+### 📊 Datenpunkte & States
+- [Allgemeine States](generalStates)
+- [Pumpen-States](pumpStates)
+- [Temperatur-States](temperatureStates)
+- [Solar-States](solarStates)
+- [Runtime-States](runtimeStates)
+- [Status-States](statusStates)
+
+### 🧠 Erweiterte Systeme
+- [Pumpen-Live & Lernsystem (ab Version 0.3.0)](Pumpen-Live-&-Lernsystem-(ab-Version-0.3.0))
+- [Statistik- und Diagnose-Module (in Entwicklung)](Geplant-Statistik-und-Diagnose)
+
+### 🕓 Versionen & Änderungen
+- [Changelog & Versionsübersicht](Changelog)
+
+
 ## 💬 Mitwirken & Feedback
 
 Fehler, Ideen oder Vorschläge sind jederzeit willkommen!  
