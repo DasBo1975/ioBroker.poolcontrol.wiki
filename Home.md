@@ -27,6 +27,54 @@ Er vereint Pumpen-, Solar-, Wartungs- und Sprachfunktionen in einem einzigen Sys
 
 ---
 
+## ⚙️ Pumpenmodi & Steuerlogik
+
+Die PoolControl-Pumpe kennt vier Betriebsarten: **Automatik**, **Manuell**, **Aus** und **Zeit**.  
+Jeder Modus hat eine eigene Logik und Priorität, um ein sicheres und energieeffizientes Verhalten zu gewährleisten.
+
+### **Automatikmodus**
+Standardbetrieb des Adapters.  
+Die Pumpe wird automatisch von den aktiven Helfern (z. B. Solar, Frost) gesteuert.  
+Temperaturdifferenzen und Schutzbedingungen werden berücksichtigt.  
+Ziel: normaler, vollautomatischer Poolbetrieb.
+
+### **Manueller Modus**
+Dient nicht zum Dauerbetrieb, sondern als Vorbereitung für Wartung oder Rückspülung.  
+Wird die Pumpe nur manuell eingeschaltet, ohne dass eine Wartung aktiv ist,  
+schaltet sie sich nach kurzer Zeit automatisch wieder ab – ein Schutzmechanismus gegen unbeabsichtigten Dauerlauf.
+
+**Richtige Reihenfolge:**
+1. Pumpenmodus auf *Manuell* stellen (`pump.mode = manual`)  
+2. Wartungsmodus aktivieren (`control.pump.maintenance_active = true`)  
+3. Pumpe manuell einschalten (`pump.pump_switch = true`)  
+   → Die Pumpe läuft nun stabil weiter, bis sie wieder manuell ausgeschaltet wird (`pump.pump_switch = false`).  
+   → Im Status erscheint: `EIN (controlHelper: Wartung)`.
+
+### **Wartungsmodus**
+Deaktiviert die Automatikfunktionen, damit die Pumpe gezielt für Tests, Inspektionen oder Reinigungen laufen kann.  
+Solar-, Frost- und Zeithelfer sind in diesem Zustand inaktiv.  
+Der Pumpenschalter (`pump.pump_switch`) wird **von Hand** ein- und ausgeschaltet.
+
+### **Zeitmodus (Time Helper)**
+Dieser Modus nutzt ausschließlich die in der **Zeitsteuerung** hinterlegten Zeitfenster  
+(`time1_*`, `time2_*`, `time3_*` inkl. Wochentage).  
+Er ist **nur aktiv**, wenn `pump.mode = time` gesetzt ist.  
+Innerhalb der aktiven Zeitfenster schaltet der **Time Helper** die Pumpe **ein**, außerhalb **aus**.  
+Wenn der Wartungsmodus aktiv ist, hat dieser stets Vorrang.
+
+### **Rückspülung**
+Kann unabhängig vom Wartungsmodus gestartet werden, empfohlen jedoch im *Manuell-Modus*.  
+Beim Drücken des Buttons **„Rückspülung starten“** (`control.pump.backwash_start = true`)  
+wird die Pumpe automatisch in den passenden Modus versetzt, führt die Rückspülung aus  
+und schaltet sich nach Ablauf der eingestellten Dauer selbstständig wieder ab.
+
+### **Analyse & Lernsystem**
+Erfasst während des Betriebs Leistungs- und Durchflusswerte,  
+lernt daraus den Normalbereich und bewertet aktuelle Abweichungen.  
+Die Analyse beeinflusst die Pumpensteuerung nicht direkt,  
+liefert aber Statusmeldungen wie „Pumpe läuft im Normalbereich“ oder „Pumpe außerhalb des Normalbereichs“.
+
+
 ## 🧱 Aufbau
 
 Der Adapter besteht aus mehreren Modulen (Helpern), die jeweils einen bestimmten Aufgabenbereich abdecken:
